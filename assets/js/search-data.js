@@ -23,7 +23,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/software/";
           },
-        },{id: "post-reevaluating-the-security-of-sparse-secret-ring-learning-with-errors",
+        },{id: "post-recent-advances-in-threshold-fhe-t-out-of-n-decryption-and-distributed-key-generation",
+        
+          title: "Recent Advances in Threshold FHE: t-out-of-n Decryption and Distributed Key Generation",
+        
+        description: "TL;DR: We study t-out-of-n threshold FHE, in which any t out of n parties can decrypt. When the set of decryptors is fixed before decryption (synchronous setting), we show that prior efficient schemes are vulnerable to key-recovery attacks when honest parties partially decrypt the same ciphertext for different sets of decryptors, e.g., when decryption is retried after a party drops out, and we fix them at essentially no cost using pseudorandom masks. When it is not (asynchronous setting), we give Shamir-based constructions over BFV, BGV and CKKS with significantly smaller moduli, as well as the first Shamir-based construction achieving strong simulation security. Finally, we show how to generate threshold-CKKS keys without a trusted dealer, while keeping bootstrapping as efficient as in single-key CKKS.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/survey-threshold/";
+          
+        },
+      },{id: "post-reevaluating-the-security-of-sparse-secret-ring-learning-with-errors",
         
           title: "Reevaluating the Security of Sparse Secret Ring Learning with Errors",
         
