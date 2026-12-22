@@ -2,7 +2,7 @@
 layout: post
 title: >
   Recent Advances in Threshold FHE: t-out-of-n Decryption and Distributed Key Generation
-date: 2026-11-04 00:00:00-0000
+date: 2026-12-22 00:00:00-0000
 description: >
   TL;DR: We study t-out-of-n threshold FHE, in which any t out of n parties can decrypt. When the set of decryptors is fixed before decryption (synchronous setting), we show that prior efficient schemes are vulnerable to key-recovery attacks when honest parties partially decrypt the same ciphertext for different sets of decryptors, e.g., when decryption is retried after a party drops out, and we fix them at essentially no cost using pseudorandom masks. When it is not (asynchronous setting), we give Shamir-based constructions over BFV, BGV and CKKS with significantly smaller moduli, as well as the first Shamir-based construction achieving strong simulation security. Finally, we show how to generate threshold-CKKS keys without a trusted dealer, while keeping bootstrapping as efficient as in single-key CKKS.
 author: Alain Passelègue
@@ -49,7 +49,7 @@ How to escape this dilemma depends on the decryption model:
 
 <div class="row mt-3">
     <div class="col-sm-12 mt-3 mt-md-0 mx-auto d-block">
-        {% include figure.liquid loading="eager" path="assets/img/blog/2611_Alain/1.png" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid loading="eager" path="assets/img/blog/2612_Alain/1.png" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
 <div class="caption">
@@ -94,7 +94,7 @@ Each PRF value $F_{k_{i,j}}(S, \mathsf{ct})$ appears with a plus sign in the mas
 
 <div class="row mt-3">
     <div class="col-sm-12 mt-3 mt-md-0 mx-auto d-block">
-        {% include figure.liquid loading="eager" path="assets/img/blog/2611_Alain/2.png" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid loading="eager" path="assets/img/blog/2612_Alain/2.png" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
 <div class="caption">
@@ -226,7 +226,7 @@ In [MHP+25], we use a temporary ThFHE scheme to homomorphically run the key gene
 
 <div class="row mt-3">
     <div class="col-sm-12 mt-3 mt-md-0 mx-auto d-block">
-        {% include figure.liquid loading="eager" path="assets/img/blog/2611_Alain/3.png" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid loading="eager" path="assets/img/blog/2612_Alain/3.png" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
 <div class="caption">
@@ -237,38 +237,38 @@ The main protocol has 4 rounds (variants with 2 and 3 rounds are also given), an
 
 ## References
 
-[AL21] M. R. Albrecht and R. W. F. Lai, "Subtractive Sets over Cyclotomic Rings: Limits of Schnorr-like Arguments over Lattices." CRYPTO 2021
+[AL21] M. R. Albrecht and R. W. F. Lai, "Subtractive Sets over Cyclotomic Rings: Limits of Schnorr-like Arguments over Lattices." CRYPTO 2021.
 
-[BBN+25] D. Boneh, B. Bünz, K. Nayak, L. Rotem, and V. Shoup, "Context-Dependent Threshold Decryption and its Applications." ASIACRYPT 2025
+[BBN+25] D. Boneh, B. Bünz, K. Nayak, L. Rotem, and V. Shoup, "Context-Dependent Threshold Decryption and its Applications." ASIACRYPT 2025.
 
-[BEHG20] D. Boneh, S. Eskandarian, L. Hanzlik, and N. Greco, "Single Secret Leader Election." ACM AFT 2020
+[BEHG20] D. Boneh, S. Eskandarian, L. Hanzlik, and N. Greco, "Single Secret Leader Election." ACM AFT 2020.
 
-[BFM+25] Z. Brakerski, O. Friedman, A. Marmor, D. Mutzari, Y. Spiizer, and N. Trieu, "Threshold FHE with Efficient Asynchronous Decryption." ePrint 2025/712
+[BFM+25] Z. Brakerski, O. Friedman, A. Marmor, D. Mutzari, Y. Spiizer, and N. Trieu, "Threshold FHE with Efficient Asynchronous Decryption." ePrint 2025/712.
 
-[BGG+18] D. Boneh, R. Gennaro, S. Goldfeder, A. Jain, S. Kim, P. M. R. Rasmussen, and A. Sahai, "Threshold Cryptosystems from Threshold Fully Homomorphic Encryption." CRYPTO 2018
+[BGG+18] D. Boneh, R. Gennaro, S. Goldfeder, A. Jain, S. Kim, P. M. R. Rasmussen, and A. Sahai, "Threshold Cryptosystems from Threshold Fully Homomorphic Encryption." CRYPTO 2018.
 
-[BTH22] J.-P. Bossuat, J. R. Troncoso-Pastoriza, and J.-P. Hubaux, "Bootstrapping for Approximate Homomorphic Encryption with Negligible Failure-Probability by Using Sparse-Secret Encapsulation." ACNS 2022
+[BTH22] J.-P. Bossuat, J. R. Troncoso-Pastoriza, and J.-P. Hubaux, "Bootstrapping for Approximate Homomorphic Encryption with Negligible Failure-Probability by Using Sparse-Secret Encapsulation." ACNS 2022.
 
-[CCP+24] J. H. Cheon, H. Choe, A. Passelègue, D. Stehlé, and E. Suvanto, "Attacks Against the IND-CPA-D Security of Exact FHE Schemes." ACM CCS 2024
+[CCP+24] J. H. Cheon, H. Choe, A. Passelègue, D. Stehlé, and E. Suvanto, "Attacks Against the IND-CPA-D Security of Exact FHE Schemes." ACM CCS 2024.
 
-[CLW25] V. Cini, R. W. F. Lai, and I. K. Y. Woo, "Pilvi: Lattice Threshold PKE with Small Decryption Shares and Improved Security." ASIACRYPT 2025
+[CLW25] V. Cini, R. W. F. Lai, and I. K. Y. Woo, "Pilvi: Lattice Threshold PKE with Small Decryption Shares and Improved Security." ASIACRYPT 2025.
 
-[CPS26] F. Colin de Verdière, A. Passelègue, and D. Stehlé, "On Threshold Fully Homomorphic Encryption with Synchronized Decryptors." ACM CCS 2026
+[CPS26] F. Colin de Verdière, A. Passelègue, and D. Stehlé, "On Threshold Fully Homomorphic Encryption with Synchronized Decryptors." ACM CCS 2026.
 
-[dPKM+24] R. del Pino, S. Katsumata, M. Maller, F. Mouhartem, T. Prest, and M.-J. Saarinen, "Threshold Raccoon: Practical Threshold Signatures from Standard Lattice Assumptions." EUROCRYPT 2024
+[dPKM+24] R. del Pino, S. Katsumata, M. Maller, F. Mouhartem, T. Prest, and M.-J. Saarinen, "Threshold Raccoon: Practical Threshold Signatures from Standard Lattice Assumptions." EUROCRYPT 2024.
 
-[EY24] E. Ebrahimi and A. Yadav, "Strongly Secure Universal Thresholdizer." ASIACRYPT 2024
+[EY24] E. Ebrahimi and A. Yadav, "Strongly Secure Universal Thresholdizer." ASIACRYPT 2024.
 
-[GKS24] K. D. Gur, J. Katz, and T. Silde, "Two-Round Threshold Lattice-Based Signatures from Threshold Homomorphic Encryption." PQCrypto 2024
+[GKS24] K. D. Gur, J. Katz, and T. Silde, "Two-Round Threshold Lattice-Based Signatures from Threshold Homomorphic Encryption." PQCrypto 2024.
 
-[KLL+26] W. Kim, C. Lee, J. Lee, A. Passelègue, and D. Stehlé, "Asynchronous Shamir-Based Threshold FHE: Smaller Moduli and Strong Simulation Security." IACR ePrint 2026/973 (extended version of a CRYPTO 2026 paper)
+[KLL+26] W. Kim, C. Lee, J. Lee, A. Passelègue, and D. Stehlé, "Asynchronous Shamir-Based Threshold FHE: Smaller Moduli and Strong Simulation Security." IACR ePrint 2026/973 (extended version of a CRYPTO 2026 paper).
 
-[MBH23] C. Mouchet, E. Bertrand, and J.-P. Hubaux, "An Efficient Threshold Access-Structure for RLWE-Based Multiparty Homomorphic Encryption." Journal of Cryptology, 36(2), 2023
+[MBH23] C. Mouchet, E. Bertrand, and J.-P. Hubaux, "An Efficient Threshold Access-Structure for RLWE-Based Multiparty Homomorphic Encryption." Journal of Cryptology, 36(2), 2023.
 
-[MCPT24] C. Mouchet, S. Chatel, A. Pyrgelis, and C. Troncoso, "Helium: Scalable MPC among Lightweight Participants and under Churn." ACM CCS 2024
+[MCPT24] C. Mouchet, S. Chatel, A. Pyrgelis, and C. Troncoso, "Helium: Scalable MPC among Lightweight Participants and under Churn." ACM CCS 2024.
 
-[MHP+25] S. Min, G. Hanrot, J. H. Park, A. Passelègue, and D. Stehlé, "Distributed Key Generation for Efficient Threshold-CKKS." ACM CCS 2026
+[MHP+25] S. Min, G. Hanrot, J. H. Park, A. Passelègue, and D. Stehlé, "Distributed Key Generation for Efficient Threshold-CKKS." ACM CCS 2026.
 
-[MTBH21] C. Mouchet, J. R. Troncoso-Pastoriza, J.-P. Bossuat, and J.-P. Hubaux, "Multiparty Homomorphic Encryption from Ring-Learning-with-Errors." PETS 2021
+[MTBH21] C. Mouchet, J. R. Troncoso-Pastoriza, J.-P. Bossuat, and J.-P. Hubaux, "Multiparty Homomorphic Encryption from Ring-Learning-with-Errors." PETS 2021.
 
-[OT25] H. Okada and T. Takagi, "Low Communication Threshold FHE from Standard (Module-)LWE." ASIACRYPT 2025
+[OT25] H. Okada and T. Takagi, "Low Communication Threshold FHE from Standard (Module-)LWE." ASIACRYPT 2025.
